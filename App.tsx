@@ -12,7 +12,7 @@ import ScamReportChat from './pages/ScamReportChat';
 import Contact from './pages/Contact';
 import VettingReport from './pages/VettingReport';
 import Login from './pages/Login';
-import Register from './pages/Login';
+import Register from './pages/Register';
 import Admin from './pages/Admin';
 import News from './pages/News';
 import NewsDetail from './pages/NewsDetail';
